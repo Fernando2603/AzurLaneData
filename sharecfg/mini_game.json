@@ -1,7 +1,14 @@
 {
   "1": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "测试小游戏",
     "type": 1,
+    "id": 1,
+    "config_csv_key": "",
+    "view_name": "TestView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
       "test": [
         1,
@@ -9,20 +16,20 @@
         3
       ]
     },
-    "config_csv": "",
-    "name": "测试小游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "TestView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 1,
     "hub_id": 1,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "2": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "小吃小游戏",
     "type": 1,
+    "id": 2,
+    "config_csv_key": "",
+    "view_name": "SnackView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
       "memory_time": 5,
       "score_level": [
@@ -39,20 +46,11 @@
         "0": 0
       }
     },
-    "config_csv": "",
-    "name": "小吃小游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "SnackView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 2,
     "hub_id": 1,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "3": {
-    "id": 3,
-    "type": 3,
     "config_data": [
       5,
       [
@@ -62,23 +60,33 @@
       ],
       2
     ],
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "神社小游戏",
+    "type": 3,
+    "id": 3,
     "config_csv_key": "",
+    "view_name": "ShrineView",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": {
       "target": 100000
     },
-    "view_name": "ShrineView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "request_data": 1,
     "hub_id": 4,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "4": {
     "config_data": "",
+    "mediator_name": "FireworkFactoryMediator",
+    "name": "制作烟花",
     "type": 2,
+    "id": 4,
+    "config_csv_key": "",
+    "view_name": "FireworkFactoryView",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": {
+      "roundTime": 50,
       "score_reference": [
         [
           140,
@@ -92,55 +100,83 @@
           90,
           210
         ]
-      ],
-      "roundTime": 50
+      ]
     },
-    "config_csv": "",
-    "name": "制作烟花",
-    "config_csv_key": "",
-    "request_data": 1,
-    "view_name": "FireworkFactoryView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 4,
     "hub_id": 1,
-    "mediator_name": "FireworkFactoryMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "5": {
     "config_data": "",
+    "mediator_name": "ShootingGameMediator",
+    "name": "打靶游戏",
     "type": 2,
+    "id": 5,
+    "config_csv_key": "",
+    "view_name": "ShootingGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
-      "fireCD": 1,
+      "moveSpeed": 4,
+      "baseTime": 12,
       "targetScore": [
         10,
         5,
         2
       ],
-      "baseTime": 12,
       "score_level": [
         0,
         10,
         25,
         35
       ],
-      "bonusTime": 0,
-      "moveSpeed": 4
+      "fireCD": 1,
+      "bonusTime": 0
     },
-    "config_csv": "",
-    "name": "打靶游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "ShootingGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 5,
     "hub_id": 1,
-    "mediator_name": "ShootingGameMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "6": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "音乐小游戏",
     "type": 2,
+    "id": 6,
+    "config_csv_key": "",
+    "view_name": "MusicGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
+      "special_score": 5000,
+      "good": 300,
+      "latergoodtime": 0.2,
+      "speed_max": 100,
+      "Slist": [
+        [
+          82920,
+          167880
+        ],
+        [
+          49440,
+          69240
+        ],
+        [
+          50100,
+          157080
+        ],
+        [
+          74280,
+          166440
+        ],
+        [
+          72840,
+          131880
+        ]
+      ],
+      "miss": 0,
+      "speed_min": 60,
+      "combo": 100,
       "laterperfecttime": 0.1,
       "SSlist": [
         [
@@ -164,33 +200,7 @@
           175840
         ]
       ],
-      "perfecttime": 0.1,
-      "combo": 100,
-      "speed_min": 60,
-      "perfect": 600,
       "special_combo": 0,
-      "Blist": [
-        [
-          27640,
-          55960
-        ],
-        [
-          16480,
-          23080
-        ],
-        [
-          16700,
-          52360
-        ],
-        [
-          24760,
-          55480
-        ],
-        [
-          24280,
-          43960
-        ]
-      ],
       "Alist": [
         [
           55280,
@@ -213,9 +223,29 @@
           87920
         ]
       ],
-      "special_score": 5000,
-      "latergoodtime": 0.2,
-      "miss": 0,
+      "perfecttime": 0.1,
+      "Blist": [
+        [
+          27640,
+          55960
+        ],
+        [
+          16480,
+          23080
+        ],
+        [
+          16700,
+          52360
+        ],
+        [
+          24760,
+          55480
+        ],
+        [
+          24280,
+          43960
+        ]
+      ],
       "story": [
         [
           "OUXIANGRICHANG1"
@@ -240,65 +270,49 @@
         80,
         100
       ],
-      "Slist": [
-        [
-          82920,
-          167880
-        ],
-        [
-          49440,
-          69240
-        ],
-        [
-          50100,
-          157080
-        ],
-        [
-          74280,
-          166440
-        ],
-        [
-          72840,
-          131880
-        ]
-      ],
-      "good": 300,
-      "speed_max": 100,
-      "goodtime": 0.25
+      "goodtime": 0.25,
+      "perfect": 600
     },
-    "config_csv": "",
-    "name": "音乐小游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "MusicGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 6,
     "hub_id": 2,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "7": {
     "config_data": "",
-    "type": 2,
-    "request_data": 1,
-    "config_csv": "activity_event_linkgame",
+    "mediator_name": "HoloLiveLinkGameMediator",
     "name": "holo连连看",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 7,
     "view_name": "HoloLiveLinkGameView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 7,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 3,
-    "mediator_name": "HoloLiveLinkGameMediator"
+    "config_csv": "activity_event_linkgame",
+    "game_room": 0
   },
   "8": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "鬼怒修行QTE游戏",
     "type": 2,
+    "id": 8,
+    "config_csv_key": "",
+    "view_name": "QTEGameView",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": {
+      "gameTime": 60,
       "targetComboScore": [
         250,
         500
+      ],
+      "shrineGameId": 3,
+      "scorePerHit": 10,
+      "targetCombo": [
+        25,
+        50
       ],
       "comboAddScore": [
         5,
@@ -308,89 +322,82 @@
         5,
         10
       ],
-      "roundTime": 4,
-      "gameTime": 60,
-      "shrineGameId": 3,
-      "targetCombo": [
-        25,
-        50
-      ],
-      "scorePerHit": 10
+      "roundTime": 4
     },
-    "config_csv": "",
-    "name": "鬼怒修行QTE游戏",
-    "config_csv_key": "",
-    "request_data": 1,
-    "view_name": "QTEGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 8,
     "hub_id": 4,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "9": {
     "config_data": "",
-    "type": 2,
-    "request_data": 1,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "春节叠叠乐",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 9,
     "view_name": "StackGameView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 9,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 5,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "10": {
     "config_data": "",
-    "type": 2,
-    "request_data": 1,
-    "config_csv": "activity_event_question",
+    "mediator_name": "MiniHubMediator",
     "name": "元宵答题",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 10,
     "view_name": "LanternFestivalView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 10,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 6,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "activity_event_question",
+    "game_room": 0
   },
   "11": {
     "config_data": "",
-    "type": 2,
-    "request_data": 1,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "解密游戏",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 11,
     "view_name": "DecodeMiniGameView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 11,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 7,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "12": {
     "config_data": "",
-    "type": 2,
-    "request_data": 1,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "消消乐",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 12,
     "view_name": "Match3GameView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 12,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 8,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "13": {
     "config_data": "",
+    "mediator_name": "TowerClimbingMediator",
+    "name": "啾啾大冒险",
     "type": 4,
+    "id": 13,
+    "config_csv_key": "",
+    "view_name": "TowerClimbingGameView",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": [
       [
         [
@@ -446,63 +453,56 @@
         ]
       ]
     ],
-    "config_csv": "",
-    "name": "啾啾大冒险",
-    "config_csv_key": "",
-    "request_data": 1,
-    "view_name": "TowerClimbingGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 13,
     "hub_id": 9,
-    "mediator_name": "TowerClimbingMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "14": {
     "config_data": "",
-    "type": 2,
-    "request_data": 1,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "啾啾转转乐",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 14,
     "view_name": "RollingBallGameView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 14,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 10,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "15": {
     "config_data": "",
-    "type": 2,
-    "request_data": 1,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "万圣节小游戏",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 15,
     "view_name": "HalloweenGameView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 15,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 25,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "16": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "音乐小游戏",
     "type": 2,
+    "id": 16,
+    "config_csv_key": "",
+    "view_name": "MusicGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
-      "laterperfecttime": 0.1,
-      "special_score": 5000,
-      "latergoodtime": 0.2,
-      "combo_interval": [
-        10,
-        20,
-        40,
-        60,
-        80,
-        100
-      ],
+      "speed_max": 100,
       "miss": 0,
+      "speed_min": 60,
+      "perfect": 600,
+      "laterperfecttime": 0.1,
       "story": [
         [],
         [],
@@ -512,40 +512,38 @@
         [],
         []
       ],
-      "good": 300,
-      "speed_min": 60,
-      "combo": 100,
-      "misstime": 0.35,
-      "perfect": 600,
       "special_combo": 0,
+      "latergoodtime": 0.2,
       "perfecttime": 0.1,
-      "speed_max": 100,
-      "goodtime": 0.25
+      "special_score": 5000,
+      "good": 300,
+      "misstime": 0.35,
+      "combo_interval": [
+        10,
+        20,
+        40,
+        60,
+        80,
+        100
+      ],
+      "goodtime": 0.25,
+      "combo": 100
     },
-    "config_csv": "",
-    "name": "音乐小游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "MusicGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 16,
     "hub_id": 12,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "17": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "沙排小游戏",
     "type": 2,
+    "id": 17,
+    "config_csv_key": "",
+    "view_name": "VolleyballGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
-      "endScore": [
-        5,
-        5,
-        5,
-        5,
-        5,
-        5,
-        5
-      ],
       "story": [
         [
           "JIARIHANGXIANRICHANG1"
@@ -562,6 +560,15 @@
         [
           "JIARIHANGXIANRICHANG4"
         ]
+      ],
+      "endScore": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
       ],
       "minorChar": [
         2,
@@ -582,35 +589,35 @@
         7
       ]
     },
-    "config_csv": "",
-    "name": "沙排小游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "VolleyballGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 17,
     "hub_id": 13,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "18": {
     "config_data": "",
-    "type": 2,
-    "request_data": 1,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "2002啾啾雪合战小游戏",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 18,
     "view_name": "SnowballGameView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 18,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 14,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "19": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "2020小吃街小游戏",
     "type": 1,
+    "id": 19,
+    "config_csv_key": "",
+    "view_name": "NewYearSnackView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
       "memory_time": 5,
       "score_level": [
@@ -627,20 +634,11 @@
         "0": 0
       }
     },
-    "config_csv": "",
-    "name": "2020小吃街小游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "NewYearSnackView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 19,
     "hub_id": 15,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "20": {
-    "id": 20,
-    "type": 3,
     "config_data": [
       5,
       [
@@ -650,80 +648,89 @@
       ],
       2
     ],
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "2020敲钟小游戏",
+    "type": 3,
     "config_csv_key": "",
-    "request_data": 1,
+    "id": 20,
     "view_name": "NewYearShrineView",
     "is_ranking": 0,
-    "game_room": 0,
+    "request_data": 1,
     "simple_config_data": "",
     "hub_id": 14,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "21": {
     "config_data": "",
-    "type": 2,
-    "request_data": 1,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "2021抚顺大冒险II",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 21,
     "view_name": "FushunAdventureView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 21,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 16,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "22": {
     "config_data": "",
-    "type": 2,
-    "request_data": 1,
-    "config_csv": "activity_event_question",
+    "mediator_name": "MiniHubMediator",
     "name": "元宵答题2",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 22,
     "view_name": "LanternFestivalView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 22,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 17,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "activity_event_question",
+    "game_room": 0
   },
   "23": {
     "config_data": "",
-    "type": 2,
-    "request_data": 1,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "打地鼠",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 23,
     "view_name": "PokeMoleView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 23,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 18,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "24": {
     "config_data": "",
-    "type": 2,
-    "request_data": 0,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "啾啾握手会",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 24,
     "view_name": "IdolMasterView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 24,
+    "request_data": 0,
+    "simple_config_data": "",
     "hub_id": 19,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "25": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "小吃小游戏",
     "type": 1,
+    "id": 25,
+    "config_csv_key": "",
+    "view_name": "SnackView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
       "memory_time": 5,
       "score_level": [
@@ -740,21 +747,22 @@
         "0": 0
       }
     },
-    "config_csv": "",
-    "name": "小吃小游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "SnackView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 25,
     "hub_id": 20,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "26": {
     "config_data": "",
+    "mediator_name": "FireworkFactoryMediator",
+    "name": "制作烟花",
     "type": 2,
+    "id": 26,
+    "config_csv_key": "",
+    "view_name": "FireworkFactoryView",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": {
+      "roundTime": 50,
       "score_reference": [
         [
           140,
@@ -768,54 +776,53 @@
           90,
           210
         ]
-      ],
-      "roundTime": 50
+      ]
     },
-    "config_csv": "",
-    "name": "制作烟花",
-    "config_csv_key": "",
-    "request_data": 1,
-    "view_name": "FireworkFactoryView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 26,
     "hub_id": 20,
-    "mediator_name": "FireworkFactoryMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "27": {
     "config_data": "",
+    "mediator_name": "ShootingGameMediator",
+    "name": "打靶游戏",
     "type": 2,
+    "id": 27,
+    "config_csv_key": "",
+    "view_name": "ShootingGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
-      "fireCD": 1,
+      "moveSpeed": 4,
+      "baseTime": 12,
       "targetScore": [
         10,
         5,
         2
       ],
-      "baseTime": 12,
       "score_level": [
         0,
         10,
         25,
         35
       ],
-      "bonusTime": 0,
-      "moveSpeed": 4
+      "fireCD": 1,
+      "bonusTime": 0
     },
-    "config_csv": "",
-    "name": "打靶游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "ShootingGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 27,
     "hub_id": 20,
-    "mediator_name": "ShootingGameMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "28": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "啾啾牛仔",
     "type": 2,
+    "id": 28,
+    "config_csv_key": "",
+    "view_name": "RopingCowGameView",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": {
       "drop": [
         [
@@ -876,35 +883,35 @@
         []
       ]
     },
-    "config_csv": "",
-    "name": "啾啾牛仔",
-    "config_csv_key": "",
-    "request_data": 1,
-    "view_name": "RopingCowGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 28,
     "hub_id": 56,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "29": {
     "config_data": "",
-    "type": 2,
-    "request_data": 0,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "猜叉子小游戏",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 29,
     "view_name": "GuessForkGameView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 29,
+    "request_data": 0,
+    "simple_config_data": "",
     "hub_id": 22,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "30": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "打捞团小游戏",
     "type": 2,
+    "id": 30,
+    "config_csv_key": "",
+    "view_name": "CatchTreasureGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
       "drop_ids": [
         [
@@ -944,50 +951,50 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "打捞团小游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "CatchTreasureGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 30,
     "hub_id": 23,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "31": {
     "config_data": "",
-    "type": 2,
-    "request_data": 0,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "夕立改造小游戏",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 31,
     "view_name": "EatFoodGameView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 31,
+    "request_data": 0,
+    "simple_config_data": "",
     "hub_id": 35,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "32": {
     "config_data": "",
-    "type": 2,
-    "request_data": 0,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "古立特小游戏",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 32,
     "view_name": "GridGameView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 32,
+    "request_data": 0,
+    "simple_config_data": "",
     "hub_id": 26,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "33": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "冰壶小游戏",
     "type": 2,
+    "id": 33,
+    "config_csv_key": "",
+    "view_name": "CurlingGameView",
+    "is_ranking": 1,
+    "request_data": 0,
     "simple_config_data": {
       "skin_shop_id": 2020772,
       "drop": [
@@ -1028,20 +1035,11 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "冰壶小游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "CurlingGameView",
-    "is_ranking": 1,
-    "game_room": 0,
-    "id": 33,
     "hub_id": 38,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "34": {
-    "id": 34,
-    "type": 3,
     "config_data": [
       5,
       [
@@ -1051,22 +1049,22 @@
       ],
       2
     ],
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "神社指挥官许愿",
+    "type": 3,
+    "id": 34,
     "config_csv_key": "",
+    "view_name": "Shrine2022View",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": {
       "target": 100000
     },
-    "view_name": "Shrine2022View",
-    "is_ranking": 0,
-    "game_room": 0,
-    "request_data": 1,
     "hub_id": 27,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "35": {
-    "id": 35,
-    "type": 5,
     "config_data": [
       0,
       [
@@ -1080,25 +1078,35 @@
       ],
       1
     ],
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "神社舰娘许愿",
+    "type": 5,
+    "id": 35,
     "config_csv_key": "",
+    "view_name": "Shrine2022View",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": [
       8,
       59261,
       1
     ],
-    "view_name": "Shrine2022View",
-    "is_ranking": 0,
-    "game_room": 0,
-    "request_data": 1,
     "hub_id": 27,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "36": {
     "config_data": "",
+    "mediator_name": "FireworkFactoryMediator",
+    "name": "新年烟花工坊",
     "type": 2,
+    "id": 36,
+    "config_csv_key": "",
+    "view_name": "FireworkFactory2022View",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": {
+      "roundTime": 50,
       "score_reference": [
         [
           140,
@@ -1112,83 +1120,82 @@
           90,
           210
         ]
-      ],
-      "roundTime": 50
+      ]
     },
-    "config_csv": "",
-    "name": "新年烟花工坊",
-    "config_csv_key": "",
-    "request_data": 1,
-    "view_name": "FireworkFactory2022View",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 36,
     "hub_id": 28,
-    "mediator_name": "FireworkFactoryMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "37": {
     "config_data": "",
-    "type": 2,
-    "request_data": 1,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "2021抚顺大冒险III",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 37,
     "view_name": "Fushun3GameView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 37,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 53,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "38": {
     "config_data": "",
-    "type": 2,
-    "request_data": 1,
-    "config_csv": "activity_event_question",
+    "mediator_name": "MiniHubMediator",
     "name": "元宵答题3",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 38,
     "view_name": "LanternFestivalView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 38,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 30,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "activity_event_question",
+    "game_room": 0
   },
   "39": {
     "config_data": "",
-    "type": 2,
-    "simple_config_data": [],
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "解密游戏",
+    "type": 2,
+    "id": 39,
     "config_csv_key": "",
-    "request_data": 1,
     "view_name": "DecodeMiniGameView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 39,
+    "request_data": 1,
+    "simple_config_data": [],
     "hub_id": 31,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "40": {
     "config_data": "",
-    "type": 2,
-    "simple_config_data": [],
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "啾啾躲猫猫",
+    "type": 2,
+    "id": 40,
     "config_csv_key": "",
-    "request_data": 1,
     "view_name": "HideSeekGameView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 40,
+    "request_data": 1,
+    "simple_config_data": [],
     "hub_id": 32,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "41": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "冰淇淋小游戏",
     "type": 2,
+    "id": 41,
+    "config_csv_key": "",
+    "view_name": "IceCreamGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
       "drop_ids": [
         [
@@ -1228,20 +1235,20 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "冰淇淋小游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "IceCreamGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 41,
     "hub_id": 33,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "42": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "女仆蛋糕小游戏",
     "type": 2,
+    "id": 42,
+    "config_csv_key": "",
+    "view_name": "CookGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
       "drop_ids": [
         [
@@ -1281,21 +1288,44 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "女仆蛋糕小游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "CookGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 42,
     "hub_id": 34,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "43": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "莱莎炸弹小游戏",
     "type": 2,
+    "id": 43,
+    "config_csv_key": "",
+    "view_name": "RyzaMiniGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
+      "story": [
+        [
+          "LAISHARICHANG1"
+        ],
+        [
+          "LAISHARICHANG2"
+        ],
+        [
+          "LAISHARICHANG3"
+        ],
+        [
+          "LAISHARICHANG4"
+        ],
+        [
+          "LAISHARICHANG5"
+        ],
+        [
+          "LAISHARICHANG6"
+        ],
+        [
+          "LAISHARICHANG7"
+        ]
+      ],
       "drop_ids": [
         [
           2,
@@ -1332,45 +1362,22 @@
           95128,
           1
         ]
-      ],
-      "story": [
-        [
-          "LAISHARICHANG1"
-        ],
-        [
-          "LAISHARICHANG2"
-        ],
-        [
-          "LAISHARICHANG3"
-        ],
-        [
-          "LAISHARICHANG4"
-        ],
-        [
-          "LAISHARICHANG5"
-        ],
-        [
-          "LAISHARICHANG6"
-        ],
-        [
-          "LAISHARICHANG7"
-        ]
       ]
     },
-    "config_csv": "",
-    "name": "莱莎炸弹小游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "RyzaMiniGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 43,
     "hub_id": 36,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "44": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "PVZ小游戏",
     "type": 2,
+    "id": 44,
+    "config_csv_key": "",
+    "view_name": "BeachGuardGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
       "drop": [
         [
@@ -1410,20 +1417,11 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "PVZ小游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "BeachGuardGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 44,
     "hub_id": 37,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "45": {
-    "id": 45,
-    "type": 3,
     "config_data": [
       5,
       [
@@ -1433,23 +1431,23 @@
       ],
       2
     ],
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "2023神社指挥官许愿",
+    "type": 3,
+    "id": 45,
     "config_csv_key": "",
-    "simple_config_data": {
-      "target": 100000,
-      "shipGameID": 46
-    },
     "view_name": "Shrine2022View",
     "is_ranking": 0,
-    "game_room": 0,
     "request_data": 1,
+    "simple_config_data": {
+      "shipGameID": 46,
+      "target": 100000
+    },
     "hub_id": 37,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "46": {
-    "id": 46,
-    "type": 5,
     "config_data": [
       0,
       [
@@ -1463,24 +1461,33 @@
       ],
       1
     ],
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "2023神社舰娘许愿",
+    "type": 5,
+    "id": 46,
     "config_csv_key": "",
+    "view_name": "Shrine2022View",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": [
       8,
       59372,
       1
     ],
-    "view_name": "Shrine2022View",
-    "is_ranking": 0,
-    "game_room": 0,
-    "request_data": 1,
     "hub_id": 37,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "47": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "春节叠叠乐复刻",
     "type": 2,
+    "id": 47,
+    "config_csv_key": "",
+    "view_name": "StackGameView",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": {
       "drop": [
         [
@@ -1520,20 +1527,20 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "春节叠叠乐复刻",
-    "config_csv_key": "",
-    "request_data": 1,
-    "view_name": "StackGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 47,
     "hub_id": 39,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "48": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "年兽小游戏",
     "type": 2,
+    "id": 48,
+    "config_csv_key": "",
+    "view_name": "NenjuuMiniGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
       "drop": [
         [
@@ -1573,35 +1580,35 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "年兽小游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "NenjuuMiniGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 48,
     "hub_id": 40,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "49": {
     "config_data": "",
-    "type": 2,
-    "request_data": 1,
-    "config_csv": "activity_event_question",
+    "mediator_name": "MiniHubMediator",
     "name": "元宵答题4",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 49,
     "view_name": "LanternFestivalView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 49,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 41,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "activity_event_question",
+    "game_room": 0
   },
   "50": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "2023情人节小游戏",
     "type": 2,
+    "id": 50,
+    "config_csv_key": "",
+    "view_name": "ValentineQteGameView",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": {
       "drop_ids": [
         [
@@ -1641,20 +1648,20 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "2023情人节小游戏",
-    "config_csv_key": "",
-    "request_data": 1,
-    "view_name": "ValentineQteGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 50,
     "hub_id": 63,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "51": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "Butt Battle",
     "type": 2,
+    "id": 51,
+    "config_csv_key": "",
+    "view_name": "DOAPPMiniGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
       "drop": [
         [
@@ -1694,50 +1701,50 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "Butt Battle",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "DOAPPMiniGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 51,
     "hub_id": 43,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "52": {
     "config_data": "",
-    "type": 2,
-    "request_data": 0,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "六周年搬矿石小游戏",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 52,
     "view_name": "OreMiniGameView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 52,
+    "request_data": 0,
+    "simple_config_data": "",
     "hub_id": 44,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "53": {
     "config_data": "",
-    "type": 2,
-    "request_data": 0,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "(海岛)打捞团小游戏",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 53,
     "view_name": "IslandCatchTreasureGameView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 53,
+    "request_data": 0,
+    "simple_config_data": "",
     "hub_id": 44,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "54": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "(海岛)啾啾大冒险",
     "type": 2,
+    "id": 54,
+    "config_csv_key": "",
+    "view_name": "IslandTowerClimbingGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": [
       [
         [
@@ -1793,35 +1800,35 @@
         ]
       ]
     ],
-    "config_csv": "",
-    "name": "(海岛)啾啾大冒险",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "IslandTowerClimbingGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 54,
     "hub_id": 44,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "55": {
     "config_data": "",
-    "type": 2,
-    "request_data": 0,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "古立特小游戏2",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 55,
     "view_name": "GridGameReView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 55,
+    "request_data": 0,
+    "simple_config_data": "",
     "hub_id": 46,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "56": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "城堡挑战赛Q版小游戏",
     "type": 2,
+    "id": 56,
+    "config_csv_key": "",
+    "view_name": "CastleGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
       "drop_ids": [
         [
@@ -1861,20 +1868,20 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "城堡挑战赛Q版小游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "CastleGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 56,
     "hub_id": 47,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "57": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "祖玛弹珠小游戏",
     "type": 2,
+    "id": 57,
+    "config_csv_key": "",
+    "view_name": "LaunchBallGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
       "drop_ids": [
         [
@@ -1914,20 +1921,20 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "祖玛弹珠小游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "LaunchBallGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 57,
     "hub_id": 48,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "58": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "赛车活跃小游戏",
     "type": 2,
+    "id": 58,
+    "config_csv_key": "",
+    "view_name": "RacingMiniGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
       "drop": [
         [
@@ -1967,21 +1974,48 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "赛车活跃小游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "RacingMiniGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 58,
     "hub_id": 49,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "59": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "帆船小游戏",
     "type": 2,
+    "id": 59,
+    "config_csv_key": "",
+    "view_name": "SailBoatGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
+      "show_time": [
+        "timer",
+        [
+          [
+            2024,
+            10,
+            24
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            2024,
+            11,
+            7
+          ],
+          [
+            23,
+            59,
+            59
+          ]
+        ]
+      ],
       "drop_ids": [
         [
           2,
@@ -2018,49 +2052,22 @@
           304106,
           1
         ]
-      ],
-      "show_time": [
-        "timer",
-        [
-          [
-            2024,
-            10,
-            24
-          ],
-          [
-            0,
-            0,
-            0
-          ]
-        ],
-        [
-          [
-            2024,
-            11,
-            7
-          ],
-          [
-            23,
-            59,
-            59
-          ]
-        ]
       ]
     },
-    "config_csv": "",
-    "name": "帆船小游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "SailBoatGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 59,
     "hub_id": 50,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "60": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "女仆蛋糕小游戏II",
     "type": 2,
+    "id": 60,
+    "config_csv_key": "",
+    "view_name": "CookGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
       "drop_ids": [
         [
@@ -2100,20 +2107,11 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "女仆蛋糕小游戏II",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "CookGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 60,
     "hub_id": 51,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "61": {
-    "id": 61,
-    "type": 5,
     "config_data": [
       0,
       [
@@ -2127,24 +2125,24 @@
       ],
       1
     ],
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "2024神社舰娘许愿",
+    "type": 5,
+    "id": 61,
     "config_csv_key": "",
+    "view_name": "Shrine2022View",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": [
       8,
       59850,
       1
     ],
-    "view_name": "Shrine2022View",
-    "is_ranking": 0,
-    "game_room": 0,
-    "request_data": 1,
     "hub_id": 51,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "62": {
-    "id": 62,
-    "type": 3,
     "config_data": [
       5,
       [
@@ -2154,23 +2152,32 @@
       ],
       2
     ],
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "2024神社指挥官许愿",
+    "type": 3,
+    "id": 62,
     "config_csv_key": "",
-    "simple_config_data": {
-      "target": 100000,
-      "shipGameID": 61
-    },
     "view_name": "Shrine2022View",
     "is_ranking": 0,
-    "game_room": 0,
     "request_data": 1,
+    "simple_config_data": {
+      "shipGameID": 61,
+      "target": 100000
+    },
     "hub_id": 51,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "63": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "PVZ小游戏复刻",
     "type": 2,
+    "id": 63,
+    "config_csv_key": "",
+    "view_name": "BeachGuardGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
       "drop": [
         [
@@ -2210,35 +2217,35 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "PVZ小游戏复刻",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "BeachGuardGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 63,
     "hub_id": 52,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "64": {
     "config_data": "",
-    "type": 2,
-    "request_data": 1,
-    "config_csv": "activity_event_question",
+    "mediator_name": "MiniHubMediator",
     "name": "元宵答题2024",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 64,
     "view_name": "LanternFestivalView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 64,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 54,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "activity_event_question",
+    "game_room": 0
   },
   "65": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "水管工小游戏",
     "type": 2,
+    "id": 65,
+    "config_csv_key": "",
+    "view_name": "PipeGameView",
+    "is_ranking": 1,
+    "request_data": 0,
     "simple_config_data": {
       "drop_ids": [
         [
@@ -2278,20 +2285,20 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "水管工小游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "PipeGameView",
-    "is_ranking": 1,
-    "game_room": 0,
-    "id": 65,
     "hub_id": 55,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "66": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "Manjuu Cake Tower",
     "type": 2,
+    "id": 66,
+    "config_csv_key": "",
+    "view_name": "TouchCakeGameView",
+    "is_ranking": 1,
+    "request_data": 1,
     "simple_config_data": {
       "drop_ids": [
         [
@@ -2331,20 +2338,20 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "Manjuu Cake Tower",
-    "config_csv_key": "",
-    "request_data": 1,
-    "view_name": "TouchCakeGameView",
-    "is_ranking": 1,
-    "game_room": 0,
-    "id": 66,
     "hub_id": 57,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "67": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "宿舍拍手小游戏(用于存分数",
     "type": 2,
+    "id": 67,
+    "config_csv_key": "",
+    "view_name": "EatFoodGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
       "drop_ids": [
         [
@@ -2384,20 +2391,20 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "宿舍拍手小游戏(用于存分数",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "EatFoodGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 67,
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "68": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "海盗广告小游戏",
     "type": 2,
+    "id": 68,
+    "config_csv_key": "",
+    "view_name": "BoatAdGameView",
+    "is_ranking": 1,
+    "request_data": 1,
     "simple_config_data": {
       "drop_ids": [
         [
@@ -2437,21 +2444,42 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "海盗广告小游戏",
-    "config_csv_key": "",
-    "request_data": 1,
-    "view_name": "BoatAdGameView",
-    "is_ranking": 1,
-    "game_room": 0,
-    "id": 68,
     "hub_id": 58,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "69": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "tolove联动小游戏",
     "type": 2,
+    "id": 69,
+    "config_csv_key": "",
+    "view_name": "ToLoveGameView",
+    "is_ranking": 1,
+    "request_data": 0,
     "simple_config_data": {
+      "story": [
+        [
+          "WEIXIANFAMINGPOJINZHONGRICHANG1"
+        ],
+        [
+          "WEIXIANFAMINGPOJINZHONGRICHANG2"
+        ],
+        [
+          "WEIXIANFAMINGPOJINZHONGRICHANG3"
+        ],
+        [
+          "WEIXIANFAMINGPOJINZHONGRICHANG4"
+        ],
+        [
+          "WEIXIANFAMINGPOJINZHONGRICHANG5"
+        ],
+        [
+          "WEIXIANFAMINGPOJINZHONGRICHANG6"
+        ],
+        []
+      ],
       "drop_ids": [
         [
           5,
@@ -2488,43 +2516,13 @@
           316307,
           1
         ]
-      ],
-      "story": [
-        [
-          "WEIXIANFAMINGPOJINZHONGRICHANG1"
-        ],
-        [
-          "WEIXIANFAMINGPOJINZHONGRICHANG2"
-        ],
-        [
-          "WEIXIANFAMINGPOJINZHONGRICHANG3"
-        ],
-        [
-          "WEIXIANFAMINGPOJINZHONGRICHANG4"
-        ],
-        [
-          "WEIXIANFAMINGPOJINZHONGRICHANG5"
-        ],
-        [
-          "WEIXIANFAMINGPOJINZHONGRICHANG6"
-        ],
-        []
       ]
     },
-    "config_csv": "",
-    "name": "tolove联动小游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "ToLoveGameView",
-    "is_ranking": 1,
-    "game_room": 0,
-    "id": 69,
     "hub_id": 59,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "70": {
-    "id": 70,
-    "type": 5,
     "config_data": [
       0,
       [
@@ -2538,24 +2536,24 @@
       ],
       1
     ],
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "2024神社舰娘许愿",
+    "type": 5,
+    "id": 70,
     "config_csv_key": "",
+    "view_name": "Shrine2022View",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": [
       8,
       65066,
       1
     ],
-    "view_name": "Shrine2022View",
-    "is_ranking": 0,
-    "game_room": 0,
-    "request_data": 1,
     "hub_id": 60,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "71": {
-    "id": 71,
-    "type": 3,
     "config_data": [
       5,
       [
@@ -2565,23 +2563,32 @@
       ],
       2
     ],
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "2024神社指挥官许愿",
+    "type": 3,
+    "id": 71,
     "config_csv_key": "",
-    "simple_config_data": {
-      "target": 100000,
-      "shipGameID": 70
-    },
     "view_name": "Shrine2022View",
     "is_ranking": 0,
-    "game_room": 0,
     "request_data": 1,
+    "simple_config_data": {
+      "shipGameID": 70,
+      "target": 100000
+    },
     "hub_id": 60,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "72": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "冰壶小游戏",
     "type": 2,
+    "id": 72,
+    "config_csv_key": "",
+    "view_name": "CurlingGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
       "drop": [
         [
@@ -2621,20 +2628,20 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "冰壶小游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "CurlingGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 72,
     "hub_id": 60,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "73": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "年兽小游戏(抚顺大冒险4 IV 复刻)",
     "type": 2,
+    "id": 73,
+    "config_csv_key": "",
+    "view_name": "NenjuuMiniGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
       "drop": [
         [
@@ -2674,50 +2681,50 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "年兽小游戏(抚顺大冒险4 IV 复刻)",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "NenjuuMiniGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 73,
     "hub_id": 61,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "74": {
     "config_data": "",
-    "type": 2,
-    "request_data": 1,
-    "config_csv": "activity_event_question",
+    "mediator_name": "MiniHubMediator",
     "name": "元宵答题2025",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 74,
     "view_name": "LanternFestivalView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 74,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 62,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "activity_event_question",
+    "game_room": 0
   },
   "75": {
     "config_data": "",
-    "type": 2,
-    "request_data": 0,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "猜拳小游戏",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 75,
     "view_name": "EatFoodGameView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 75,
+    "request_data": 0,
+    "simple_config_data": "",
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "76": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "Villa Resort Minigame - Shipgirl Game",
     "type": 2,
+    "id": 76,
+    "config_csv_key": "",
+    "view_name": "WatermelonGameView",
+    "is_ranking": 1,
+    "request_data": 0,
     "simple_config_data": {
       "drop_ids": [
         [
@@ -2757,20 +2764,20 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "Villa Resort Minigame - Shipgirl Game",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "WatermelonGameView",
-    "is_ranking": 1,
-    "game_room": 0,
-    "id": 76,
     "hub_id": 64,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "77": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "Villa Resort Minigame - Manjuu Salvaging Crew",
     "type": 2,
+    "id": 77,
+    "config_csv_key": "",
+    "view_name": "CatchTreasureGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
       "drop_ids": [
         [
@@ -2810,20 +2817,20 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "Villa Resort Minigame - Manjuu Salvaging Crew",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "CatchTreasureGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 77,
     "hub_id": 65,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "78": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "节奏游戏",
     "type": 2,
+    "id": 78,
+    "config_csv_key": "",
+    "view_name": "MusicBeatGameView",
+    "is_ranking": 1,
+    "request_data": 0,
     "simple_config_data": {
       "drop_ids": [
         [
@@ -2863,20 +2870,11 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "节奏游戏",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "MusicBeatGameView",
-    "is_ranking": 1,
-    "game_room": 0,
-    "id": 78,
     "hub_id": 66,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "79": {
-    "id": 79,
-    "type": 5,
     "config_data": [
       0,
       [
@@ -2890,24 +2888,24 @@
       ],
       1
     ],
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "2025神社舰娘许愿",
+    "type": 5,
+    "id": 79,
     "config_csv_key": "",
+    "view_name": "WinterFestival2025ShrineView",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": [
       8,
       65794,
       1
     ],
-    "view_name": "WinterFestival2025ShrineView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "request_data": 1,
     "hub_id": 67,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "80": {
-    "id": 80,
-    "type": 3,
     "config_data": [
       5,
       [
@@ -2917,27 +2915,32 @@
       ],
       2
     ],
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "2025神社指挥官许愿",
+    "type": 3,
+    "id": 80,
     "config_csv_key": "",
-    "simple_config_data": {
-      "target": 100000,
-      "shipGameID": 79
-    },
     "view_name": "WinterFestival2025ShrineView",
     "is_ranking": 0,
-    "game_room": 0,
     "request_data": 1,
+    "simple_config_data": {
+      "shipGameID": 79,
+      "target": 100000
+    },
     "hub_id": 67,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "81": {
-    "id": 81,
-    "type": 2,
     "config_data": [],
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "Fei Yuen's Great Adventure",
+    "type": 2,
+    "id": 81,
     "config_csv_key": "",
+    "view_name": "PacGameView",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": {
       "drop_ids": [
         [
@@ -2977,35 +2980,35 @@
         ]
       ]
     },
-    "view_name": "PacGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "request_data": 1,
     "hub_id": 68,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "82": {
     "config_data": "",
-    "type": 2,
-    "request_data": 1,
-    "config_csv": "activity_event_question",
+    "mediator_name": "MiniHubMediator",
     "name": "元宵答题2026",
+    "type": 2,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 82,
     "view_name": "LanternFestivalView",
     "is_ranking": 0,
-    "game_room": 0,
-    "id": 82,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 69,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "activity_event_question",
+    "game_room": 0
   },
   "83": {
-    "id": 83,
-    "type": 2,
     "config_data": [],
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "doa联动切西瓜",
+    "type": 2,
+    "id": 83,
     "config_csv_key": "",
+    "view_name": "CutFruitGameView",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": {
       "drop_ids": [
         [
@@ -3045,16 +3048,20 @@
         ]
       ]
     },
-    "view_name": "CutFruitGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "request_data": 1,
     "hub_id": 70,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "86": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "Butt Battle",
     "type": 2,
+    "id": 86,
+    "config_csv_key": "",
+    "view_name": "DOAPPMiniGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
       "drop": [
         [
@@ -3094,30 +3101,21 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "Butt Battle",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "DOAPPMiniGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 86,
     "hub_id": 75,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "87": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "Volleyball Scrimmage",
     "type": 2,
+    "id": 87,
+    "config_csv_key": "",
+    "view_name": "VolleyballGameView",
+    "is_ranking": 0,
+    "request_data": 0,
     "simple_config_data": {
-      "endScore": [
-        5,
-        5,
-        5,
-        5,
-        5,
-        5,
-        5
-      ],
       "story": [
         [
           "JIARIHANGXIANRICHANG1"
@@ -3134,6 +3132,15 @@
         [
           "JIARIHANGXIANRICHANG4"
         ]
+      ],
+      "endScore": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
       ],
       "minorChar": [
         2,
@@ -3154,24 +3161,20 @@
         7
       ]
     },
-    "config_csv": "",
-    "name": "Volleyball Scrimmage",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "VolleyballGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "id": 87,
     "hub_id": 76,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "84": {
-    "id": 84,
-    "type": 2,
     "config_data": [],
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "Operation Vacation",
+    "type": 2,
+    "id": 84,
     "config_csv_key": "",
+    "view_name": "SortGameView",
+    "is_ranking": 1,
+    "request_data": 1,
     "simple_config_data": {
       "drop_ids": [
         [
@@ -3211,16 +3214,20 @@
         ]
       ]
     },
-    "view_name": "SortGameView",
-    "is_ranking": 1,
-    "game_room": 0,
-    "request_data": 1,
     "hub_id": 71,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "88": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "Rhythm Game Rerun",
     "type": 2,
+    "id": 88,
+    "config_csv_key": "",
+    "view_name": "MusicBeatGameView",
+    "is_ranking": 1,
+    "request_data": 0,
     "simple_config_data": {
       "drop_ids": [
         [
@@ -3260,24 +3267,20 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "Rhythm Game Rerun",
-    "config_csv_key": "",
-    "request_data": 0,
-    "view_name": "MusicBeatGameView",
-    "is_ranking": 1,
-    "game_room": 0,
-    "id": 88,
     "hub_id": 77,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "89": {
-    "id": 89,
-    "type": 2,
     "config_data": [],
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "过马路小游戏",
+    "type": 2,
+    "id": 89,
     "config_csv_key": "",
+    "view_name": "CrossRoadGameView",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": {
       "drop_ids": [
         [
@@ -3317,92 +3320,96 @@
         ]
       ]
     },
-    "view_name": "CrossRoadGameView",
-    "is_ranking": 0,
-    "game_room": 0,
-    "request_data": 1,
     "hub_id": 78,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 0
   },
   "1001": {
     "config_data": "",
-    "type": 1,
-    "request_data": 1,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "小游戏厅抚顺大冒险",
+    "type": 1,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 1001,
     "view_name": "GameRoomFushun3View",
     "is_ranking": 0,
-    "game_room": 1,
-    "id": 1001,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 1
   },
   "1002": {
     "config_data": "",
-    "type": 1,
-    "request_data": 1,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "小游戏厅叠叠乐",
+    "type": 1,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 1002,
     "view_name": "GameRoomPileGameView",
     "is_ranking": 0,
-    "game_room": 1,
-    "id": 1002,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 1
   },
   "1003": {
     "config_data": "",
-    "type": 1,
-    "request_data": 1,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "小游戏厅三消",
+    "type": 1,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 1003,
     "view_name": "GameRoomMatch3View",
     "is_ranking": 0,
-    "game_room": 2,
-    "id": 1003,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 2
   },
   "1004": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "小游戏厅打靶",
     "type": 1,
+    "id": 1004,
+    "config_csv_key": "",
+    "view_name": "GameRoomShootingView",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": {
-      "fireCD": 1,
+      "moveSpeed": 4,
+      "baseTime": 12,
       "targetScore": [
         10,
         5,
         2
       ],
-      "baseTime": 12,
       "score_level": [
         0,
         10,
         25,
         35
       ],
-      "bonusTime": 0,
-      "moveSpeed": 4
+      "fireCD": 1,
+      "bonusTime": 0
     },
-    "config_csv": "",
-    "name": "小游戏厅打靶",
-    "config_csv_key": "",
-    "request_data": 1,
-    "view_name": "GameRoomShootingView",
-    "is_ranking": 0,
-    "game_room": 3,
-    "id": 1004,
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 3
   },
   "1005": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "小游戏厅小吃街",
     "type": 1,
+    "id": 1005,
+    "config_csv_key": "",
+    "view_name": "GameRoomSnackView",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": {
       "memory_time": 5,
       "score_level": [
@@ -3419,24 +3426,31 @@
         "0": 0
       }
     },
-    "config_csv": "",
-    "name": "小游戏厅小吃街",
-    "config_csv_key": "",
-    "request_data": 1,
-    "view_name": "GameRoomSnackView",
-    "is_ranking": 0,
-    "game_room": 4,
-    "id": 1005,
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 4
   },
   "1006": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "小游戏厅修行",
     "type": 1,
+    "id": 1006,
+    "config_csv_key": "",
+    "view_name": "GameRoomQTEView",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": {
+      "gameTime": 60,
       "targetComboScore": [
         250,
         500
+      ],
+      "shrineGameId": 3,
+      "scorePerHit": 10,
+      "targetCombo": [
+        25,
+        50
       ],
       "comboAddScore": [
         5,
@@ -3446,44 +3460,37 @@
         5,
         10
       ],
-      "roundTime": 4,
-      "gameTime": 60,
-      "shrineGameId": 3,
-      "targetCombo": [
-        25,
-        50
-      ],
-      "scorePerHit": 10
+      "roundTime": 4
     },
-    "config_csv": "",
-    "name": "小游戏厅修行",
-    "config_csv_key": "",
-    "request_data": 1,
-    "view_name": "GameRoomQTEView",
-    "is_ranking": 0,
-    "game_room": 5,
-    "id": 1006,
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 5
   },
   "1007": {
     "config_data": "",
-    "type": 1,
-    "request_data": 1,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "小游戏厅蛋糕保卫战",
+    "type": 1,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 1007,
     "view_name": "GameRoomPokeView",
     "is_ranking": 0,
-    "game_room": 6,
-    "id": 1007,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 6
   },
   "1008": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "小游戏厅啾啾大冒险",
     "type": 1,
+    "id": 1008,
+    "config_csv_key": "",
+    "view_name": "GameRoomTowerView",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": [
       [
         [
@@ -3539,80 +3546,80 @@
         ]
       ]
     ],
-    "config_csv": "",
-    "name": "小游戏厅啾啾大冒险",
-    "config_csv_key": "",
-    "request_data": 1,
-    "view_name": "GameRoomTowerView",
-    "is_ranking": 0,
-    "game_room": 7,
-    "id": 1008,
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 7
   },
   "1009": {
     "config_data": "",
-    "type": 1,
-    "request_data": 1,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "小游戏厅大冒险2",
+    "type": 1,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 1009,
     "view_name": "GameRoomFushun2View",
     "is_ranking": 0,
-    "game_room": 8,
-    "id": 1009,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 8
   },
   "1010": {
     "config_data": "",
-    "type": 1,
-    "request_data": 1,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "小游戏厅转转乐",
+    "type": 1,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 1010,
     "view_name": "GameRoomRollingView",
     "is_ranking": 0,
-    "game_room": 9,
-    "id": 1010,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 9
   },
   "1011": {
     "config_data": "",
-    "type": 1,
-    "request_data": 1,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "小游戏厅万圣节",
+    "type": 1,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 1011,
     "view_name": "GameRoomHalloweenView",
     "is_ranking": 0,
-    "game_room": 10,
-    "id": 1011,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 10
   },
   "1012": {
     "config_data": "",
-    "type": 1,
-    "request_data": 1,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "小游戏厅雪合战",
+    "type": 1,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 1012,
     "view_name": "GameRoomSnowballView",
     "is_ranking": 0,
-    "game_room": 11,
-    "id": 1012,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 11
   },
   "1013": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "小游戏厅水管工",
     "type": 1,
+    "id": 1013,
+    "config_csv_key": "",
+    "view_name": "GameRoomPipeView",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": {
       "drop_ids": [
         [
@@ -3652,20 +3659,20 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "小游戏厅水管工",
-    "config_csv_key": "",
-    "request_data": 1,
-    "view_name": "GameRoomPipeView",
-    "is_ranking": 0,
-    "game_room": 12,
-    "id": 1013,
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 12
   },
   "1014": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "小游戏厅蛋糕",
     "type": 1,
+    "id": 1014,
+    "config_csv_key": "",
+    "view_name": "GameRoomCookView",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": {
       "drop_ids": [
         [
@@ -3705,20 +3712,20 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "小游戏厅蛋糕",
-    "config_csv_key": "",
-    "request_data": 1,
-    "view_name": "GameRoomCookView",
-    "is_ranking": 0,
-    "game_room": 13,
-    "id": 1014,
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 13
   },
   "1015": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "小游戏厅祖玛",
     "type": 1,
+    "id": 1015,
+    "config_csv_key": "",
+    "view_name": "GameRoomLaunchView",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": {
       "drop_ids": [
         [
@@ -3758,35 +3765,35 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "小游戏厅祖玛",
-    "config_csv_key": "",
-    "request_data": 1,
-    "view_name": "GameRoomLaunchView",
-    "is_ranking": 0,
-    "game_room": 14,
-    "id": 1015,
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 14
   },
   "1016": {
     "config_data": "",
-    "type": 1,
-    "request_data": 1,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "小游戏厅打捞",
+    "type": 1,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 1016,
     "view_name": "GameRoomTreasureView",
     "is_ranking": 0,
-    "game_room": 15,
-    "id": 1016,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 15
   },
   "1017": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "小游戏厅沙滩保卫",
     "type": 1,
+    "id": 1017,
+    "config_csv_key": "",
+    "view_name": "GameRoomGuardView",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": {
       "drop": [
         [
@@ -3826,95 +3833,95 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "小游戏厅沙滩保卫",
-    "config_csv_key": "",
-    "request_data": 1,
-    "view_name": "GameRoomGuardView",
-    "is_ranking": 0,
-    "game_room": 16,
-    "id": 1017,
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 16
   },
   "1018": {
     "config_data": "",
-    "type": 1,
-    "request_data": 1,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "小游戏厅搬矿石",
+    "type": 1,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 1018,
     "view_name": "GameRoomOreView",
     "is_ranking": 0,
-    "game_room": 17,
-    "id": 1018,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 17
   },
   "1019": {
     "config_data": "",
-    "type": 1,
-    "request_data": 1,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "小游戏厅啾啾牛仔",
+    "type": 1,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 1019,
     "view_name": "GameRoomRopingCowView",
     "is_ranking": 0,
-    "game_room": 18,
-    "id": 1019,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 18
   },
   "1020": {
     "config_data": "",
-    "type": 1,
-    "request_data": 1,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "小游戏厅啾啾冰壶战",
+    "type": 1,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 1020,
     "view_name": "GameRoomCurlingView",
     "is_ranking": 0,
-    "game_room": 19,
-    "id": 1020,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 19
   },
   "1021": {
     "config_data": "",
-    "type": 1,
-    "request_data": 1,
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "小游戏厅大冒险3",
+    "type": 1,
     "config_csv_key": "",
-    "simple_config_data": "",
+    "id": 1021,
     "view_name": "GameRoomFushun3View",
     "is_ranking": 0,
-    "game_room": 20,
-    "id": 1021,
+    "request_data": 1,
+    "simple_config_data": "",
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 20
   },
   "1025": {
     "config_data": "",
-    "type": 1,
-    "simple_config_data": [],
-    "config_csv": "",
+    "mediator_name": "MiniHubMediator",
     "name": "小游戏厅躲猫猫",
+    "type": 1,
+    "id": 1025,
     "config_csv_key": "",
-    "request_data": 1,
     "view_name": "GameRoomHideSeekView",
     "is_ranking": 0,
-    "game_room": 24,
-    "id": 1025,
+    "request_data": 1,
+    "simple_config_data": [],
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 24
   },
   "1026": {
     "config_data": "",
+    "mediator_name": "MiniHubMediator",
+    "name": "小游戏厅冰激凌",
     "type": 1,
+    "id": 1026,
+    "config_csv_key": "",
+    "view_name": "GameRoomIceCreamView",
+    "is_ranking": 0,
+    "request_data": 1,
     "simple_config_data": {
       "drop_ids": [
         [
@@ -3954,16 +3961,9 @@
         ]
       ]
     },
-    "config_csv": "",
-    "name": "小游戏厅冰激凌",
-    "config_csv_key": "",
-    "request_data": 1,
-    "view_name": "GameRoomIceCreamView",
-    "is_ranking": 0,
-    "game_room": 25,
-    "id": 1026,
     "hub_id": 45,
-    "mediator_name": "MiniHubMediator"
+    "config_csv": "",
+    "game_room": 25
   },
   "all": [
     1,
